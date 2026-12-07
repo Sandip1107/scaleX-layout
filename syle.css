@@ -107,6 +107,9 @@ main h1{
     width:min(100%,340px);
     background-color: #0E0E0E;
 }
+.card:hover{
+    transform: translateY(6px);
+}
 .card img {
     width: 100%;
     aspect-ratio: 16/10;
